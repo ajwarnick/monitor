@@ -4,17 +4,17 @@
     "url": "https://www.anthonywarnick.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.anthonywarnick.com.ico",
     "slug": "main-domain",
-    "status": "down",
+    "status": "up",
     "uptime": "99.63%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "94.73%",
-    "uptimeMonth": "95.04%",
+    "uptimeDay": "99.46%",
+    "uptimeWeek": "94.66%",
+    "uptimeMonth": "95.02%",
     "uptimeYear": "97.81%",
     "time": 384,
-    "timeDay": 0,
-    "timeWeek": 348,
-    "timeMonth": 294,
-    "timeYear": 382,
+    "timeDay": 213,
+    "timeWeek": 335,
+    "timeMonth": 292,
+    "timeYear": 381,
     "dailyMinutesDown": {
       "2025-12-23": 21,
       "2025-12-24": 32,
@@ -99,7 +99,7 @@
       "2026-12-13": 795,
       "2026-12-18": 364,
       "2026-12-19": 166,
-      "2026-12-22": 0
+      "2026-12-22": 8
     }
   },
   {
@@ -326,7 +326,7 @@
       "2026-03-29": 14,
       "2026-04-16": 43,
       "2026-04-21": 190,
-      "2026-12-22": 230,
+      "2026-12-22": 238,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
